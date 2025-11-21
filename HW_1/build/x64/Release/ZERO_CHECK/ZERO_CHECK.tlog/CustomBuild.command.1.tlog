@@ -1,0 +1,10 @@
+^C:\USERS\МАКСИМ\DESKTOP\HW_1\BUILD\CMAKEFILES\C3AF6720272A13BFA0F30ACED86FC3BF\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Максим/Desktop/HW_1 -BC:/Users/Максим/Desktop/HW_1/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/Максим/Desktop/HW_1/build/UnifiedSmartPointers.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
